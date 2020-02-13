@@ -1,5 +1,5 @@
-* Chapter1 AWS기본
-* 
+* Chapter1 AWSの基本
+* Chapter2 AWSを利用する
 
 # Chapter1 AWS기본
 AWS（Amazon Web Services） : Amazon社が提供するクラウドサービス
