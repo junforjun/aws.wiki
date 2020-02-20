@@ -1,2 +1,2 @@
-# yyyy-mm-dd 스터디 정리 - KIM YOUNHO
+# mm-dd 이름
 내용정리해주세요
