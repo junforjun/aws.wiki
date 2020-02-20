@@ -79,15 +79,24 @@ region = us-west-2
 output = json
 ~~~
 
-7. CLI사용
+**7. CLI사용**
 - AWS CLI는 AWS상의 모든 API사용이 가능
 
 - aws 서비스명 리소스동작 코멘드
 ~~~
 $ aws ec2 describe-security-groups
-$ aws ec2 describe-security-groups --output json
 $ aws s3 ls
 ~~~
 
 - 옵션지정후 출력
     - --profile, --region, --output, --filters, --query
+~~~
+$ aws ec2 describe-security-groups --region us-west-2 --output json
+$ aws ec2 describe-security-groups --filters "Name=kim"
+$ aws ec2 describe-security-groups --query 'Reservations[].Instances[].InstanceId'
+~~~
+
+- filters와query의 차이점
+    - filters는 더블퀘테이션, query는 싱글퀘테이션
+    - filters는 단순 조건문이 필요할때 사용
+    - query는 연산자에 의한 복잡한 조건검색시 사용(복수테이블 조인등...)
