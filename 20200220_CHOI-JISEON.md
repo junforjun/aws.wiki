@@ -78,3 +78,16 @@ output = text
 region = us-west-2
 output = json
 ~~~
+
+7. CLI사용
+- AWS CLI는 AWS상의 모든 API사용이 가능
+
+- aws 서비스명 리소스동작 코멘드
+~~~
+$ aws ec2 describe-security-groups
+$ aws ec2 describe-security-groups --output json
+$ aws s3 ls
+~~~
+
+- 옵션지정후 출력
+    - --profile, --region, --output, --filters, --query
