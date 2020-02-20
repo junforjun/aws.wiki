@@ -8,7 +8,6 @@ Python으로 만들어진 아마존 웹 서비스의 API를 직접 호출할수 
 -> brew install awscli 로 해결
 
 **설치 경로 확인**
-
   $ which aws
 
   /usr/local/bin/aws
