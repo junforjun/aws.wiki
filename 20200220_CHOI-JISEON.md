@@ -7,10 +7,15 @@ Python으로 만들어진 아마존 웹 서비스의 API를 직접 호출할수 
 
 -> brew install awscli
 
-설치 경로 확인
+**설치 경로 확인**
+
 $ which aws
+
 /usr/local/bin/aws
 
-버전 확인
+**버전 확인**
+
 $ aws --version
+
 aws-cli/2.0.0 Python/3.8.1 Darwin/19.3.0 botocore/2.0.0dev4
+
