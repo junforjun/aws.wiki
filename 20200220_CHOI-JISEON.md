@@ -1,5 +1,6 @@
 **Chapter2**
 * 2-2 AWS CLI
+
 Python으로 만들어진 아마존 웹 서비스의 API를 직접 호출할수 있도록 도와주는 명령어
 
 1. CLI설치후 버전확인을 위해 aws --version 명령어를 실행시켰지만 not found aws
