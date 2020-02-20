@@ -3,15 +3,20 @@
   chapter2 AWS이용
 
    2-1 AWS이용준비
+
    ・Role Policy 차이점
+
     Role은 Policy로 구성 Policy는 서비스 별로 할 수 있는 작업을 정의한 규칙
 https://brunch.co.kr/@alden/50
 
    2-2 AWS CLI 
+
     ・CLI인스톨과설정
+
       Linux(CentOS7)로 테스트 함
 
    2-3 AWS SDK
+
     ・SDK인스톨및설정   
 
    2-4 VPC네트워크작성
